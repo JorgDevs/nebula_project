@@ -73,26 +73,9 @@ const Layout = ( {children} : { children: React.ReactNode } ) => {
                 </div>
             </div>
         </section>
-        {/* 
-         * SECCIÓN DERECHA - Área del Formulario (Móvil + Desktop)
-         * 
-         * Clases CSS:
-         * - flex flex-1: ocupa el espacio restante disponible
-         * - flex-col: distribuye elementos en columna
-         * - items-center: centra horizontalmente
-         * - bg-white: fondo blanco
-         * - p-4 py-10: padding móvil (horizontal 4, vertical 10)
-         * - lg:justify-center: centra verticalmente en pantallas grandes
-         * - lg:p-10 lg:py-0: padding desktop mayor y sin padding vertical
-         */}
+        
         <section className="flex flex-1 flex-col items-center bg-white p-4 py-10 lg:justify-center lg:p-10 lg:py-0">
-            {/* 
-             * Logo móvil - solo visible en pantallas pequeñas
-             * 
-             * - mb-16: margen inferior para separar del formulario
-             * - lg:hidden: oculto en pantallas grandes (lg y mayores)
-             * - w-[200px] lg:w-[250px]: responsive pero oculto en lg+ así que la clase lg no aplica
-             */}
+           
             <div className="mb-16 lg:hidden">
                 <Image
             src="/assets/icons/logo-full-brand.svg"

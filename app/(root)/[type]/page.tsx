@@ -64,10 +64,10 @@ const page = async ({ searchParams, params }: SearchParamProps) => {
       {files.total > 0 ? (
         <section className='file-list'>
           {files.documents.map((file: Models.Document) => (
-            <>
+            <React.Fragment key={file.$id}>
               {/* Cada archivo se renderiza usando el componente Card */}
-              <Card key={file.$id} file={file} />
-            </>
+              <Card file={file} />
+            </React.Fragment>
           ))}
         </section>
       ) : (

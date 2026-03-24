@@ -12,25 +12,27 @@
     <img src="https://img.shields.io/badge/-Appwrite-black?style=for-the-badge&logoColor=white&logo=appwrite&color=FD366E" alt="appwrite" />
   </div>
 
-<h3 align="center">Storage and File Sharing Platform</h3>
+<h3 align="center">Plataforma de almacenamiento y compartición de archivos
+</h3>
 
    <div align="center">
-     <b>A modern cloud-based file manager built with Next.js 15, React 19 and Appwrite.</b>
+     <b>Un gestor de archivos moderno basado en la nube, desarrollado con Next.js 15, React 19 y Appwrite.
+     </b>
   </div>
 </div>
 
 ## 📋 <a name="table">Table of Contents</a>
 
-1. 🤖 [Introduction](#introduction)
+1. 🤖 [Introduccion](#introduction)
 2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
+3. 🔋 [Caracteristicas](#features)
 4. 🤸 [Quick Start](#quick-start)
 
 
-## <a name="introduction">🤖 Introduction</a>
+## <a name="introduction">🤖 Introduccion</a>
 
-Nebula is a modern storage management and file sharing platform that enables users to easily upload, manage, download, and share files.  
-Built with **Next.js 15**, **React 19**, **TailwindCSS**, and the **Appwrite SDK**, the project focuses on performance, clean UI/UX, and scalable architecture.
+Nebula es una plataforma moderna de gestión de almacenamiento y compartición de archivos que permite a los usuarios subir, gestionar, descargar y compartir archivos fácilmente.
+Desarrollada con **Next.js 15**, **React 19**, **TailwindCSS** y el **SDK de Appwrite**, la plataforma se centra en el rendimiento, una interfaz de usuario limpia y una arquitectura escalable.
 
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
@@ -42,28 +44,26 @@ Built with **Next.js 15**, **React 19**, **TailwindCSS**, and the **Appwrite SDK
 - ShadCN
 - TypeScript
 
-## <a name="features">🔋 Features</a>
+## <a name="features">🔋 Caracteristicas</a>
+👉 **Autenticación de usuario con Appwrite**: Implementa las funciones de registro, inicio de sesión y cierre de sesión mediante el sistema de autenticación de Appwrite.
 
-👉 **User Authentication with Appwrite**: Implement signup, login, and logout functionality using Appwrite's authentication system.
+👉 **Carga de archivos**: Carga fácilmente diversos tipos de archivos, como documentos, imágenes, vídeos y audio, garantizando la seguridad de todos tus datos importantes.
 
-👉 **FIle Uploads**: Effortlessly upload a variety of file types, including documents, images, videos, and audio, ensuring all your important data.
+👉 **Visualización y gestión de archivos**: Los usuarios pueden explorar los archivos cargados y almacenados en Appwrite, verlos en una nueva pestaña, renombrarlos o eliminarlos.
 
-👉 **View and Manage Files**: Users can browse through their uploaded files stored in Appwrite storage, view on a new tab, rename file or delete.
+👉 **Descarga de archivos**: Los usuarios pueden descargar los archivos cargados y acceder instantáneamente a documentos esenciales.
 
-👉 **Download Files**: Users can download their uploaded files giving them instant access to essential documents.
+👉 **Compartir archivos**: Comparte fácilmente los archivos cargados con otros usuarios, facilitando la colaboración y el acceso a contenido importante.
 
-👉 **File Sharing**: Users can easily share their uploaded files with others, enabling collaboration and easy access to important content.
+👉 **Panel de control**: Obtén información valiosa de un vistazo con un panel de control dinámico que muestra el almacenamiento total y consumido, las cargas recientes y un resumen de los archivos agrupados por tipo.
 
-👉 **Dashboard**: Gain insights at a glance with a dynamic dashboard that showcases total and consumed storage, recent uploads, and a summary of files grouped by type.
+👉 **Búsqueda global**: Los usuarios pueden encontrar rápidamente archivos y contenido compartido en toda la plataforma gracias a una potente función de búsqueda global.
 
-👉 **Global Search**: Users can quickly find files and shared content across the platform with a robust global search feature.
+👉 **Opciones de ordenación**: Organiza tus archivos de forma eficiente ordenándolos por fecha, nombre o tamaño, lo que facilita enormemente su gestión.
 
-👉 **Sorting Options**: Organize files efficiently by sorting them by date, name, or size, making file management a breeze.
+👉 **Diseño moderno y adaptable**: Una interfaz de usuario moderna y minimalista que prioriza la usabilidad, garantizando una estética impecable en todos los dispositivos.
 
-👉 **Modern Responsive Design**: A fresh and minimalist UI that emphasizes usability, ensuring a clean aesthetic across all devices.
-
-and many more, including the latest **React 19**, **Next.js 15** and **Appwrite** features alongside code architecture and
-reusability
+Y muchas más funciones, incluyendo las últimas características de **React 19**, **Next.js 15** y **Appwrite**, además de una arquitectura de código optimizada y la posibilidad de reutilización.
 
 ## <a name="quick-start">🤸 Quick Start</a>
 
